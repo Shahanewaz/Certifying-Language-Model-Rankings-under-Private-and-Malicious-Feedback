@@ -23,8 +23,8 @@ The repo provides four complementary analyses:
 Use Python 3.11. Create and activate a Conda environment, then install dependencies:
 
 ```bash
-conda create -n naacl-ldp python=3.11
-conda activate naacl-ldp
+conda create -n ranking-ldp python=3.11
+conda activate ranking-ldp
 python -m pip install -r requirements.txt
 ```
 
